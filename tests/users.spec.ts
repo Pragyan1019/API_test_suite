@@ -36,7 +36,7 @@ test.describe("API testing", () => {
     const res = await apiContext.get("/users/abc");
     expect(res.status()).toBe(404);
     const re = await  apiContext.get("/users/0");
-    expect(res.status()).toBe(404);
+    expect(re.status()).toBe(404);
   })
   test('Respnse type checks @critical', async()=>{
     const response = await apiContext.get('/users');
